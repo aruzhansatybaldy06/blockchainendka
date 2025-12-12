@@ -4,10 +4,10 @@ import './App.css';
 const MOCK_CERTIFICATES = [
   {
     id: 1,
-    name: "Aruka",
+    name: "Aru",
     program: "Blockchain Basics",
     grade: "A+",
-    image: "bafybeig6z3nuviljvvhtajdynh2wrbdipbxiwneiqtxxih2mcghtq7gvuu"
+    image: "bafkreifheapzttf23jfsnkgcpztszazmoxz327kwfiv4ch3ayaprmryzdu"
   },
   {
     id: 2,
